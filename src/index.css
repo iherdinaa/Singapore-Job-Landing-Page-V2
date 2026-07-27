@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #FAA221;
+  --color-brand-primary-dark: #E08910;
+  --color-brand-navy: #111827; /* Dark navy from screenshots */
+  --color-brand-navy-light: #1F2937;
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
